@@ -1,0 +1,154 @@
+Column,Missing_Count,Missing_Percentage,Missing_Level
+q_LeadingToGoal,41592092,99.9942,Very High
+q_LeadingToAttempt,41588722,99.9861,Very High
+q_Foul,41519301,99.8192,Very High
+q_PlayerCaughtOffside,41491167,99.7515,Very High
+q_CaptainPlayerId,41484473,99.7355,Very High
+q_TeamFormation,41484435,99.7354,Very High
+q_TeamPlayerFormation,41484435,99.7354,Very High
+q_InvolvedPlayers,41484435,99.7354,Very High
+q_FormationSlot,41402542,99.5385,Very High
+q_ShotAssist,41393402,99.5165,Very High
+blocked_x,41228024,99.1189,Very High
+blocked_y,41228024,99.1189,Very High
+q_BlockedX,41228024,99.1189,Very High
+q_BlockedY,41228024,99.1189,Very High
+q_JerseyNumber,41100498,98.8123,Very High
+q_PlayerPosition,41100498,98.8123,Very High
+goal_mouth_y,41002599,98.5769,Very High
+goal_mouth_z,41002599,98.5769,Very High
+q_GoalMouthY,41002599,98.5769,Very High
+q_GoalMouthZ,41002599,98.5769,Very High
+shot_target,40998438,98.5669,Very High
+xg,40928339,98.3984,Very High
+shot_zone,40925106,98.3906,Very High
+play_pattern,40848916,98.2075,Very High
+related_player_id,40675019,97.7894,Very High
+related_event_id,40674960,97.7893,Very High
+q_RelatedEventId,40674960,97.7893,Very High
+body_part,39615023,95.241,Very High
+q_PenaltyShootoutConcededGK,36289308,87.2454,Very High
+q_DirectCorner,33797351,81.2544,Very High
+q_OppositeRelatedEvent,33658558,80.9207,Very High
+q_FirstTouch,19525861,46.9434,High
+q_OneOnOne,17899291,43.0328,High
+q_IndividualPlay,16433489,39.5088,High
+q_Volley,16433489,39.5088,High
+q_Length,14449051,34.7379,High
+q_Angle,14449051,34.7379,High
+end_x,14345711,34.4894,High
+end_y,14345712,34.4894,High
+q_PassEndX,14345711,34.4894,High
+q_PassEndY,14345712,34.4894,High
+q_ThirtyFivePlusLeft,5448966,13.1002,Moderate
+q_Zone,4144228,9.9634,Moderate
+q_ThirtyFivePlusRight,4138481,9.9496,Moderate
+q_KeeperWentWide,2242722,5.3919,Moderate
+player,417150,1.0029,Low
+player_id,412877,0.9926,Low
+q_Obstruction,324757,0.7808,Low
+q_OutOfBoxDeepRight,206602,0.4967,Low
+q_FromShotOffTarget,187291,0.4503,Low
+q_OutOfBoxRight,170922,0.4109,Low
+q_VoidYellowCard,158318,0.3806,Low
+q_SecondYellow,158318,0.3806,Low
+q_KeeperSaved,139370,0.3351,Low
+q_OwnGoal,119980,0.2885,Low
+q_OutOfBoxDeepLeft,107643,0.2588,Low
+q_OutOfBoxLeft,104829,0.252,Low
+second,103343,0.2485,Low
+q_Red,77355,0.186,Low
+team_event_id,44837,0.1078,Low
+q_ThirtyFivePlusCentre,35796,0.0861,Low
+q_DeepBoxRight,33225,0.0799,Low
+q_SavedOffline,30266,0.0728,Low
+q_ThrowinSetPiece,26739,0.0643,Low
+q_DeepBoxLeft,25483,0.0613,Low
+q_LeadingToAttempt_present,24526,0.059,Low
+q_LeadingToGoal_present,24194,0.0582,Low
+q_KeeperSaveInSixYard,23586,0.0567,Low
+q_SmallBoxRight,21693,0.0522,Low
+q_GoalDisallowed,21130,0.0508,Low
+q_Penalty,20775,0.0499,Low
+q_KeeperMissed,20775,0.0499,Low
+q_LastMan,18333,0.0441,Low
+q_SmallBoxLeft,16537,0.0398,Low
+q_OtherBodyPart,13878,0.0334,Low
+q_Feet,13663,0.0328,Low
+q_SixYardBlock,13319,0.032,Low
+q_HighCentre,12320,0.0296,Low
+q_FastBreak,10566,0.0254,Low
+q_SmallBoxCentre,10255,0.0247,Low
+q_HighLeft,9184,0.0221,Low
+q_HighClaim,9078,0.0218,Low
+q_AerialFoul,8535,0.0205,Low
+q_SetPiece,7896,0.019,Low
+q_DirectFreekick,7769,0.0187,Low
+q_ParriedDanger,7597,0.0183,Low
+q_BlockedCross,2277,0.0055,Low
+q_HighRight,2143,0.0052,Low
+q_Throughball,2131,0.0051,Low
+q_IndirectFreekickTaken,1638,0.0039,Low
+q_LowRight,1638,0.0039,Low
+q_KeeperSaveObox,1638,0.0039,Low
+q_Collected,1393,0.0033,Low
+comp,0,0.0,Complete
+season,0,0.0,Complete
+match_id,0,0.0,Complete
+event_id,0,0.0,Complete
+event_id_sub,0,0.0,Complete
+minute,0,0.0,Complete
+expanded_minute,9,0.0,Low
+period,1,0.0,Low
+team_id,0,0.0,Complete
+team,0,0.0,Complete
+type,0,0.0,Complete
+outcome,0,0.0,Complete
+x,0,0.0,Complete
+y,0,0.0,Complete
+is_shot,0,0.0,Complete
+is_goal,0,0.0,Complete
+is_touch,0,0.0,Complete
+q_Longball,0,0.0,Complete
+q_Offensive,0,0.0,Complete
+q_Defensive,0,0.0,Complete
+q_Chipped,0,0.0,Complete
+q_HeadPass,0,0.0,Complete
+q_ThrowIn,0,0.0,Complete
+q_FreekickTaken,0,0.0,Complete
+q_Cross,0,0.0,Complete
+q_Head,0,0.0,Complete
+q_IntentionalAssist,0,0.0,Complete
+q_GoalKick,0,0.0,Complete
+q_RegularPlay,0,0.0,Complete
+q_KeyPass,0,0.0,Complete
+q_Assisted,0,0.0,Complete
+q_MissLeft,0,0.0,Complete
+q_MissHigh,0,0.0,Complete
+q_LayOff,0,0.0,Complete
+q_RightFoot,0,0.0,Complete
+q_CornerTaken,0,0.0,Complete
+q_OutOfBoxCentre,0,0.0,Complete
+q_BoxCentre,0,0.0,Complete
+q_KeeperThrow,0,0.0,Complete
+q_MissRight,0,0.0,Complete
+q_LeftFoot,0,0.0,Complete
+q_Blocked,0,0.0,Complete
+q_Hands,0,0.0,Complete
+q_OutfielderBlock,0,0.0,Complete
+q_DivingSave,0,0.0,Complete
+q_BigChance,0,0.0,Complete
+q_OverRun,0,0.0,Complete
+q_KeeperSaveInTheBox,0,0.0,Complete
+q_Yellow,0,0.0,Complete
+q_LowCentre,0,0.0,Complete
+q_BigChanceCreated,0,0.0,Complete
+q_ParriedSafe,0,0.0,Complete
+q_FromCorner,0,0.0,Complete
+q_BoxLeft,0,0.0,Complete
+q_BoxRight,0,0.0,Complete
+q_LowLeft,0,0.0,Complete
+q_StandingSave,0,0.0,Complete
+q_IntentionalGoalAssist,0,0.0,Complete
+q_Foul_present,0,0.0,Complete
+q_ShotAssist_present,0,0.0,Complete

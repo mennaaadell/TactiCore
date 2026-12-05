@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.PCAModel","timestamp":1796411234858,"sparkVersion":"4.3.0","uid":"PCA_e49c591cd17f","paramMap":{"inputCol":"features","k":3,"outputCol":"pca_features"},"defaultParamMap":{"outputCol":"PCA_e49c591cd17f__output"}}

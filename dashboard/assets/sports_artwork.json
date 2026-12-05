@@ -1,0 +1,883 @@
+{
+  "provider": "TheSportsDB",
+  "providerUrl": "https://www.thesportsdb.com/",
+  "competitions": {
+    "Premier League": {
+      "openplayId": "eng",
+      "providerId": 4328,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/gasy9d1737743125.png"
+    },
+    "La Liga": {
+      "openplayId": "esp",
+      "providerId": 4335,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/ja4it51687628717.png"
+    },
+    "Serie A": {
+      "openplayId": "ita",
+      "providerId": 4332,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/67q3q21679951383.png"
+    },
+    "Bundesliga": {
+      "openplayId": "ger",
+      "providerId": 4331,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png"
+    },
+    "Ligue 1": {
+      "openplayId": "fra",
+      "providerId": 4334,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png"
+    },
+    "UEFA Champions League": {
+      "openplayId": "ucl",
+      "providerId": 4480,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/facv1u1742998896.png"
+    },
+    "UEFA Europa League": {
+      "openplayId": "uel",
+      "providerId": 4481,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/mlsr7d1718774547.png"
+    },
+    "FIFA World Cup": {
+      "openplayId": "wc",
+      "providerId": 4429,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/e7er5g1696521789.png"
+    },
+    "Africa Cup of Nations": {
+      "openplayId": "afcon",
+      "providerId": 4496,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/zmwe1j1795580942.png"
+    },
+    "UEFA Nations League A": {
+      "openplayId": "nla",
+      "providerId": 4490,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/cwsp321698386224.png"
+    },
+    "UEFA Nations League B": {
+      "openplayId": "nlb",
+      "providerId": 4490,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/cwsp321698386224.png"
+    },
+    "UEFA European Championship": {
+      "openplayId": "euro",
+      "providerId": 4502,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/bivzlu1635869135.png"
+    },
+    "Copa America": {
+      "openplayId": "copa",
+      "providerId": 4499,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/n78hen1718080720.png"
+    },
+    "FIFA Club World Cup": {
+      "openplayId": "cwc",
+      "providerId": 4503,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/yesbil1731546197.png"
+    },
+    "UEFA Super Cup": {
+      "openplayId": "usc",
+      "providerId": 4512,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/1eimvx1551123834.png"
+    },
+    "Bundesliga Relegation Playoff": {
+      "openplayId": "bunq",
+      "providerId": 4331,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/teqh1b1679952008.png"
+    },
+    "Ligue 1 Relegation Playoff": {
+      "openplayId": "l1q",
+      "providerId": 4334,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/9f7z9d1742983155.png"
+    },
+    "Olympic Games (men)": {
+      "openplayId": "oly",
+      "providerId": 5039,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/7sikh51687508671.png"
+    },
+    "CONCACAF Nations League": {
+      "openplayId": "cnl",
+      "providerId": 5280,
+      "badge": "https://r2.thesportsdb.com/images/media/league/badge/gwew651790094136.png"
+    }
+  },
+  "teams": {
+    "AC Milan": {
+      "openplayId": 80,
+      "providerId": 133667,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wvspur1448806617.png"
+    },
+    "Ajax": {
+      "openplayId": 130,
+      "providerId": 133772,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zg9tii1755495289.png"
+    },
+    "Al Ahly SC": {
+      "openplayId": 4869,
+      "providerId": 138995,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/x8753q1751421890.png"
+    },
+    "Algeria": {
+      "openplayId": 966,
+      "providerId": 134516,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rrwpry1455460218.png"
+    },
+    "Almeria": {
+      "openplayId": 1799,
+      "providerId": 133817,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yswsww1473503818.png"
+    },
+    "Angers": {
+      "openplayId": 614,
+      "providerId": 134709,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ix6q4w1678808069.png"
+    },
+    "Argentina": {
+      "openplayId": 346,
+      "providerId": 134509,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3zplhu1726167477.png"
+    },
+    "Arminia Bielefeld": {
+      "openplayId": 40,
+      "providerId": 133852,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xrrwpx1447591964.png"
+    },
+    "Arsenal": {
+      "openplayId": 13,
+      "providerId": 133604,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uyhbfe1612467038.png"
+    },
+    "Aston Villa": {
+      "openplayId": 24,
+      "providerId": 133601,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uwzw561787679026.png"
+    },
+    "Atalanta": {
+      "openplayId": 300,
+      "providerId": 134782,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/qix5ku1780561327.png"
+    },
+    "Athletic Club": {
+      "openplayId": 53,
+      "providerId": 133727,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/68w7fe1639408210.png"
+    },
+    "Atletico": {
+      "openplayId": 63,
+      "providerId": 133729,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/0ulh3q1719984315.png"
+    },
+    "Augsburg": {
+      "openplayId": 1730,
+      "providerId": 133652,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xqyyvq1473453233.png"
+    },
+    "Australia": {
+      "openplayId": 328,
+      "providerId": 134500,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eylq8x1781926138.png"
+    },
+    "Austria": {
+      "openplayId": 324,
+      "providerId": 135986,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/874p631628721400.png"
+    },
+    "Austria Wien": {
+      "openplayId": 400,
+      "providerId": 134390,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/w7j21f1779342211.png"
+    },
+    "Auxerre": {
+      "openplayId": 308,
+      "providerId": 134788,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lzdtbf1658753355.png"
+    },
+    "AZ Alkmaar": {
+      "openplayId": 243,
+      "providerId": 133767,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wtqwvv1473534757.png"
+    },
+    "Barcelona": {
+      "openplayId": 65,
+      "providerId": 133739,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wq9sir1639406443.png"
+    },
+    "Bayern": {
+      "openplayId": 37,
+      "providerId": 133664,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/01ogkh1716960412.png"
+    },
+    "Belgium": {
+      "openplayId": 339,
+      "providerId": 134515,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8xlvxv1592062265.png"
+    },
+    "Benevento": {
+      "openplayId": 1503,
+      "providerId": 134688,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rvwtpt1426870819.png"
+    },
+    "Benfica": {
+      "openplayId": 299,
+      "providerId": 134108,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/s5kxf01794325225.png"
+    },
+    "Besiktas": {
+      "openplayId": 133,
+      "providerId": 133794,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/svo05k1776827439.png"
+    },
+    "Bochum": {
+      "openplayId": 109,
+      "providerId": 133839,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kag3jy1599821108.png"
+    },
+    "Bodoe/Glimt": {
+      "openplayId": 439,
+      "providerId": 135497,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uqpwwx1449165943.png"
+    },
+    "Bologna": {
+      "openplayId": 71,
+      "providerId": 134781,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2qi1u31655592366.png"
+    },
+    "Borussia Dortmund": {
+      "openplayId": 44,
+      "providerId": 133650,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tqo8ge1716960353.png"
+    },
+    "Bosnia and Herzegovina": {
+      "openplayId": 768,
+      "providerId": 134510,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wtqqst1455463120.png"
+    },
+    "Bournemouth": {
+      "openplayId": 183,
+      "providerId": 134301,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/y08nak1534071116.png"
+    },
+    "Braga": {
+      "openplayId": 288,
+      "providerId": 134098,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hoq1s31795505850.png"
+    },
+    "Brann": {
+      "openplayId": 446,
+      "providerId": 134571,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ovuad71690695412.png"
+    },
+    "Brazil": {
+      "openplayId": 409,
+      "providerId": 134496,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jl6dip1726167280.png"
+    },
+    "Brentford": {
+      "openplayId": 189,
+      "providerId": 134355,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/grv1aw1546453779.png"
+    },
+    "Brest": {
+      "openplayId": 2332,
+      "providerId": 133704,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/z69be41598797026.png"
+    },
+    "Brighton": {
+      "openplayId": 211,
+      "providerId": 133619,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ywypts1448810904.png"
+    },
+    "Brondby IF": {
+      "openplayId": 1,
+      "providerId": 133893,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/usxoux1784825763.png"
+    },
+    "Burnley": {
+      "openplayId": 184,
+      "providerId": 133623,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ql7nl31686893820.png"
+    },
+    "Cabo Verde": {
+      "openplayId": 2555,
+      "providerId": 136477,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5jn0o71593280376.png"
+    },
+    "Cadiz": {
+      "openplayId": 1354,
+      "providerId": 134222,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e2phzp1639408503.png"
+    },
+    "Cagliari": {
+      "openplayId": 78,
+      "providerId": 134783,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/wvsvxt1447534471.png"
+    },
+    "Canada": {
+      "openplayId": 1160,
+      "providerId": 140073,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2t631f1595154867.png"
+    },
+    "Cardiff": {
+      "openplayId": 188,
+      "providerId": 133637,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xtytpt1448808285.png"
+    },
+    "Celta Vigo": {
+      "openplayId": 62,
+      "providerId": 133937,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xfjtku1690436219.png"
+    },
+    "Cesena": {
+      "openplayId": 265,
+      "providerId": 133669,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/9l00zr1677256723.png"
+    },
+    "Chelsea": {
+      "openplayId": 15,
+      "providerId": 133610,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
+    },
+    "Clermont Foot": {
+      "openplayId": 941,
+      "providerId": 134713,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4os8c01788968260.png"
+    },
+    "Colombia": {
+      "openplayId": 408,
+      "providerId": 134501,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/4ymyku1691180081.png"
+    },
+    "Como": {
+      "openplayId": 1290,
+      "providerId": 134243,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/02x81t1627405841.png"
+    },
+    "Copenhagen": {
+      "openplayId": 10,
+      "providerId": 133898,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/styqtr1473535513.png"
+    },
+    "Cordoba": {
+      "openplayId": 820,
+      "providerId": 134627,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ttyyvy1473503827.png"
+    },
+    "Cremonese": {
+      "openplayId": 2731,
+      "providerId": 134224,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/6ng2vy1579708291.png"
+    },
+    "Crystal Palace": {
+      "openplayId": 162,
+      "providerId": 133632,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ia6i3m1656014992.png"
+    },
+    "CSKA Moscow": {
+      "openplayId": 847,
+      "providerId": 134120,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1hf19s1681319986.png"
+    },
+    "Darmstadt": {
+      "openplayId": 1147,
+      "providerId": 134693,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5f3dyd1608236981.png"
+    },
+    "Deportivo": {
+      "openplayId": 59,
+      "providerId": 133816,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/62bvwv1783013156.png"
+    },
+    "Deportivo Alaves": {
+      "openplayId": 60,
+      "providerId": 134221,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mfn99h1734673842.png"
+    },
+    "Dijon": {
+      "openplayId": 1364,
+      "providerId": 133718,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/viin5f1547898121.png"
+    },
+    "Dinamo Moscow": {
+      "openplayId": 846,
+      "providerId": 133985,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/j27vke1782186818.png"
+    },
+    "Dynamo Kyiv": {
+      "openplayId": 350,
+      "providerId": 133944,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ktbncx1781158762.png"
+    },
+    "Egypt": {
+      "openplayId": 944,
+      "providerId": 136138,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uheyzo1742102234.png"
+    },
+    "Eibar": {
+      "openplayId": 824,
+      "providerId": 134626,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hccive1680933599.png"
+    },
+    "Eintracht Frankfurt": {
+      "openplayId": 45,
+      "providerId": 133814,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rurwpy1473453269.png"
+    },
+    "Elche": {
+      "openplayId": 833,
+      "providerId": 134384,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/e4vaw51655594332.png"
+    },
+    "Elfsborg": {
+      "openplayId": 452,
+      "providerId": 133984,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/svqvqq1421957626.png"
+    },
+    "Empoli": {
+      "openplayId": 272,
+      "providerId": 133695,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/c1ie6b1622561483.png"
+    },
+    "Espanyol": {
+      "openplayId": 70,
+      "providerId": 133734,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/867nzz1681703222.png"
+    },
+    "Estoril": {
+      "openplayId": 2188,
+      "providerId": 134106,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lq9h8m1628854051.png"
+    },
+    "Everton": {
+      "openplayId": 31,
+      "providerId": 133615,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eqayrf1523184794.png"
+    },
+    "FC Groningen": {
+      "openplayId": 758,
+      "providerId": 133762,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/f36qnp1666107447.png"
+    },
+    "FC Heidenheim": {
+      "openplayId": 4852,
+      "providerId": 134696,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lbj7g01608236988.png"
+    },
+    "FC Krasnodar": {
+      "openplayId": 7164,
+      "providerId": 134433,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/srxryu1473452272.png"
+    },
+    "FC Lugano": {
+      "openplayId": 478,
+      "providerId": 136037,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2kh2if1567615581.png"
+    },
+    "FC Midtjylland": {
+      "openplayId": 395,
+      "providerId": 133891,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rdwwg71792340273.png"
+    },
+    "FC Sion": {
+      "openplayId": 559,
+      "providerId": 135947,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/gzpfmv1689085319.png"
+    },
+    "Fenerbahce": {
+      "openplayId": 223,
+      "providerId": 133807,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/twxxvs1448199691.png"
+    },
+    "Feyenoord": {
+      "openplayId": 256,
+      "providerId": 133758,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uturtx1473534803.png"
+    },
+    "Fiorentina": {
+      "openplayId": 73,
+      "providerId": 133674,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/hc8nhu1656098030.png"
+    },
+    "Freiburg": {
+      "openplayId": 50,
+      "providerId": 133653,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/urwtup1473453288.png"
+    },
+    "Frosinone": {
+      "openplayId": 2732,
+      "providerId": 133818,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/a7xa151603170120.png"
+    },
+    "Fulham": {
+      "openplayId": 170,
+      "providerId": 133600,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwwvyt1448811086.png"
+    },
+    "Galatasaray": {
+      "openplayId": 294,
+      "providerId": 133804,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/io7jk21767941298.png"
+    },
+    "Genoa": {
+      "openplayId": 278,
+      "providerId": 133675,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/52s8dn1655553600.png"
+    },
+    "Getafe": {
+      "openplayId": 819,
+      "providerId": 133731,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/eyh2891655594452.png"
+    },
+    "Go Ahead Eagles": {
+      "openplayId": 874,
+      "providerId": 134304,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3hq2cy1685597026.png"
+    },
+    "Greuther Fuerth": {
+      "openplayId": 89,
+      "providerId": 134099,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/87n1901608237004.png"
+    },
+    "Guingamp": {
+      "openplayId": 426,
+      "providerId": 134244,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/5iihrp1590259631.png"
+    },
+    "Hamburg": {
+      "openplayId": 38,
+      "providerId": 133651,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tvtppt1473453296.png"
+    },
+    "Hertha Berlin": {
+      "openplayId": 47,
+      "providerId": 133658,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8okmtm1621593943.png"
+    },
+    "Hoffenheim": {
+      "openplayId": 1211,
+      "providerId": 133657,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/9hwvb21621593919.png"
+    },
+    "Inter": {
+      "openplayId": 75,
+      "providerId": 133681,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ryhu6d1617113103.png"
+    },
+    "Jablonec": {
+      "openplayId": 1007,
+      "providerId": 134395,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/f3yrh31787655742.png"
+    },
+    "Juventus": {
+      "openplayId": 87,
+      "providerId": 133676,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/uxf0gr1742983727.png"
+    },
+    "LASK": {
+      "openplayId": 365,
+      "providerId": 137261,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/oox26l1683556395.png"
+    },
+    "Le Havre": {
+      "openplayId": 217,
+      "providerId": 133862,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/aikowk1546475003.png"
+    },
+    "Lens": {
+      "openplayId": 309,
+      "providerId": 133822,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3pxoum1598797195.png"
+    },
+    "Levante": {
+      "openplayId": 832,
+      "providerId": 133732,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xwtxsx1473503739.png"
+    },
+    "Leverkusen": {
+      "openplayId": 36,
+      "providerId": 133666,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/3x9k851726760113.png"
+    },
+    "Lille": {
+      "openplayId": 607,
+      "providerId": 133711,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2giize1534005340.png"
+    },
+    "Liverpool": {
+      "openplayId": 26,
+      "providerId": 133602,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kfaher1737969724.png"
+    },
+    "Lokomotiv Moscow": {
+      "openplayId": 668,
+      "providerId": 134440,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tuyrur1473452310.png"
+    },
+    "Lorient": {
+      "openplayId": 146,
+      "providerId": 133715,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sxsttw1473504748.png"
+    },
+    "Lyon": {
+      "openplayId": 228,
+      "providerId": 133713,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/blk9771656932845.png"
+    },
+    "Man City": {
+      "openplayId": 167,
+      "providerId": 133613,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwpvry1467462651.png"
+    },
+    "Man Utd": {
+      "openplayId": 32,
+      "providerId": 133612,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xzqdr11517660252.png"
+    },
+    "PSG": {
+      "openplayId": 304,
+      "providerId": 133714,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwqrrq1473504808.png"
+    },
+    "Marseille": {
+      "openplayId": 249,
+      "providerId": 133707,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/c6bazh1779212287.png"
+    },
+    "Metz": {
+      "openplayId": 314,
+      "providerId": 133883,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/1iuew61688452857.png"
+    },
+    "Middlesbrough": {
+      "openplayId": 21,
+      "providerId": 133628,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/advjg71780068902.png"
+    },
+    "Molde": {
+      "openplayId": 441,
+      "providerId": 133958,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/apziyg1534866527.png"
+    },
+    "Montpellier": {
+      "openplayId": 311,
+      "providerId": 133709,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/8wn9x31750879448.png"
+    },
+    "Rapid Wien": {
+      "openplayId": 360,
+      "providerId": 134021,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/87y8id1779342351.png"
+    },
+    "Real Madrid": {
+      "openplayId": 52,
+      "providerId": 133738,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwvwrw1473502969.png"
+    },
+    "Rosenborg": {
+      "openplayId": 351,
+      "providerId": 133990,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/z483ps1764866361.png"
+    },
+    "Servette FC": {
+      "openplayId": 373,
+      "providerId": 133991,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/440wv71692206330.png"
+    },
+    "Slavia Prague": {
+      "openplayId": 349,
+      "providerId": 136036,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l7kl4n1759252139.png"
+    },
+    "Sturm Graz": {
+      "openplayId": 390,
+      "providerId": 137743,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ppg0j71578585847.png"
+    },
+    "Tottenham": {
+      "openplayId": 30,
+      "providerId": 133616,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dfyfhl1604094109.png"
+    },
+    "Verona": {
+      "openplayId": 76,
+      "providerId": 134784,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/p6camf1593457737.png"
+    },
+    "Wolves": {
+      "openplayId": 161,
+      "providerId": 133599,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/u9qr031621593327.png"
+    },
+    "West Ham": {
+      "openplayId": 29,
+      "providerId": 133636,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yutyxs1467459956.png"
+    },
+    "Newcastle": {
+      "openplayId": 23,
+      "providerId": 134777,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/kwaz8w1793219401.png"
+    },
+    "Leicester": {
+      "openplayId": 14,
+      "providerId": 133626,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xtxwtu1448813356.png"
+    },
+    "Southampton": {
+      "openplayId": 18,
+      "providerId": 134778,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ggqtd01621593274.png"
+    },
+    "WBA": {
+      "openplayId": 175,
+      "providerId": 133611,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rsvuxw1448813527.png"
+    },
+    "Swansea": {
+      "openplayId": 259,
+      "providerId": 133614,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/474rco1686920744.png"
+    },
+    "Stoke": {
+      "openplayId": 96,
+      "providerId": 133609,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/lz89v21781718914.png"
+    },
+    "Sunderland": {
+      "openplayId": 16,
+      "providerId": 133603,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tprtus1448813498.png"
+    },
+    "Hull": {
+      "openplayId": 214,
+      "providerId": 133617,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fbqqda1601726113.png"
+    },
+    "QPR": {
+      "openplayId": 171,
+      "providerId": 133605,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l4qscx1601721022.png"
+    },
+    "Roma": {
+      "openplayId": 84,
+      "providerId": 133682,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/jwro2s1760820674.png"
+    },
+    "Sevilla": {
+      "openplayId": 67,
+      "providerId": 133735,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vpsqqx1473502977.png"
+    },
+    "Napoli": {
+      "openplayId": 276,
+      "providerId": 133670,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/l8qyxv1742982541.png"
+    },
+    "Villarreal": {
+      "openplayId": 839,
+      "providerId": 133740,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vrypqy1473503073.png"
+    },
+    "Lazio": {
+      "openplayId": 77,
+      "providerId": 133668,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/rwqyvs1448806608.png"
+    },
+    "Real Sociedad": {
+      "openplayId": 68,
+      "providerId": 133724,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vptvpr1473502986.png"
+    },
+    "Valencia": {
+      "openplayId": 55,
+      "providerId": 133725,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/dm8l6o1655594864.png"
+    },
+    "Rennes": {
+      "openplayId": 313,
+      "providerId": 133719,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ypturx1473504818.png"
+    },
+    "Nice": {
+      "openplayId": 613,
+      "providerId": 133712,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/msy7ly1621593859.png"
+    },
+    "Torino": {
+      "openplayId": 72,
+      "providerId": 133687,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xxprty1448806802.png"
+    },
+    "Real Betis": {
+      "openplayId": 54,
+      "providerId": 133722,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/2oqulv1663245386.png"
+    },
+    "Nantes": {
+      "openplayId": 302,
+      "providerId": 133861,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/mla9x61678808018.png"
+    },
+    "Toulouse": {
+      "openplayId": 246,
+      "providerId": 133703,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/17eqox1688449282.png"
+    },
+    "Stuttgart": {
+      "openplayId": 41,
+      "providerId": 133660,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/yppyux1473454085.png"
+    },
+    "Udinese": {
+      "openplayId": 86,
+      "providerId": 133679,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/vwvstr1448806811.png"
+    },
+    "Wolfsburg": {
+      "openplayId": 33,
+      "providerId": 133655,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/ci9trv1778399557.png"
+    },
+    "Borussia M.Gladbach": {
+      "openplayId": 134,
+      "providerId": 134779,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/sysurw1473453380.png"
+    },
+    "Sassuolo": {
+      "openplayId": 2889,
+      "providerId": 133701,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xystvp1448806138.png"
+    },
+    "Mainz": {
+      "openplayId": 219,
+      "providerId": 133665,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/fhm9v51552134916.png"
+    },
+    "RBL": {
+      "openplayId": 7614,
+      "providerId": 134695,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/zjgapo1594244951.png"
+    },
+    "Werder Bremen": {
+      "openplayId": 42,
+      "providerId": 133662,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/tkvqan1716960454.png"
+    },
+    "Saint-Etienne": {
+      "openplayId": 145,
+      "providerId": 133717,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/m4ej831656423694.png"
+    },
+    "Sampdoria": {
+      "openplayId": 271,
+      "providerId": 133683,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/pr6co21655592769.png"
+    },
+    "Reims": {
+      "openplayId": 950,
+      "providerId": 133934,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/xcrw1b1592925946.png"
+    },
+    "Rayo Vallecano": {
+      "openplayId": 64,
+      "providerId": 133728,
+      "badge": "https://r2.thesportsdb.com/images/media/team/badge/nzhu941655595465.png"
+    }
+  }
+}

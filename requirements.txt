@@ -1,0 +1,13 @@
+streamlit==1.65.0
+pyspark==4.3.0
+duckdb
+pandas>=2.2,<3
+pyarrow
+numpy
+altair
+plotly
+requests
+nbformat
+jupyterlab
+reportlab>=4,<5
+openpyxl

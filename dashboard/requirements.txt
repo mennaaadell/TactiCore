@@ -1,0 +1,8 @@
+streamlit==1.65.0
+duckdb
+pandas
+pyarrow
+altair
+plotly
+reportlab>=4,<5
+openpyxl

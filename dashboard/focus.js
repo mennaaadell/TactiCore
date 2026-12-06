@@ -29,3 +29,25 @@ function isPlayStation(pad) {
   return /054c|dualsense|dualshock|playstation|sony|wireless controller/i.test(pad.id || '') &&
     !/xbox/i.test(pad.id || '');
 }
+
+function controllerFocus() {
+  let highlighted;
+  return (active = null) => {
+    let target = active;
+    if (active?.matches('[role="combobox"]')) {
+      const option = document.getElementById(active.getAttribute('aria-activedescendant') || '');
+      target = option?.matches('[role="option"]') && option.checkVisibility()
+        ? option : active.closest('[role="group"]') || active;
+    } else if (active?.matches('input[type="range"], [role="slider"]')) {
+      target = active.closest('[data-testid="stSlider"] [role="group"]') || active;
+    } else if (active?.matches('input[type="checkbox"], input[type="radio"]')) {
+      target = active.closest('label') || active.labels?.[0] || active;
+    } else if (active?.matches('[data-testid="data-grid-canvas"]')) {
+      target = active.closest('[data-testid="stDataFrame"]') || active;
+    }
+    if (target === highlighted) return;
+    highlighted?.classList.remove('tc-pad-focus');
+    highlighted = target;
+    highlighted?.classList.add('tc-pad-focus');
+  };
+}

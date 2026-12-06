@@ -793,6 +793,7 @@ export default function({ parentElement, data }) {
       button.title = button.querySelector('span').textContent + ' (' + hint + ')';
     }
   }
+  const showControllerFocus = controllerFocus();
   let gamepadFrame, previous;
   const repeatTimers = {left: 0, right: 0, up: 0, down: 0};
   let gamepadAvailable = typeof P.navigator.getGamepads === 'function';
@@ -806,6 +807,7 @@ export default function({ parentElement, data }) {
     P.cancelAnimationFrame(gamepadFrame);
     if (D.hidden) {
       previous = null;
+      showControllerFocus();
       return;
     }
     let pad;
@@ -819,6 +821,7 @@ export default function({ parentElement, data }) {
     }
     if (!pad) {
       previous = null;
+      showControllerFocus();
       setControlHints('keyboard');
       if (gamepadAvailable) setBadge('idle', 'No Controller');
       else setBadge('unavailable', 'Controller Unavailable');
@@ -827,6 +830,14 @@ export default function({ parentElement, data }) {
 
     setBadge('connected', 'Controller Connected');
     setControlHints(isPlayStation(pad) ? 'playstation' : 'gamepad');
+    const active = D.activeElement;
+    const focusScope = picker.open ? picker : dialog.open ? dialog : wrapper;
+    if (active === work.main || active === focusScope || !focusScope.contains(active)) {
+      const initial = focusScope === wrapper
+        ? (route === 'home' ? cards[selectedIndex].querySelector('.art') : tabLinks[rootTabIndex()])
+        : focusScope.querySelector('.tc-dialog-close');
+      initial?.focus({preventScroll: true});
+    }
     const [x = 0, y = 0, , ry3 = 0, , ry5 = 0] = pad.axes;
     const ry = Math.abs(ry3) > 0.15 ? ry3 : (pad.axes.length > 5 && Math.abs(ry5) > 0.15 ? ry5 : 0);
     const preferences = work.preferences();
@@ -905,6 +916,7 @@ export default function({ parentElement, data }) {
         if (input[action] && !previous[action]) runAction(action);
       }
     }
+    showControllerFocus(wrapper.contains(D.activeElement) ? D.activeElement : null);
     previous = input;
     gamepadFrame = P.requestAnimationFrame(updateGamepad);
   }
@@ -922,6 +934,7 @@ export default function({ parentElement, data }) {
     discardPlots(wrapper);
     listeners.abort();
     P.cancelAnimationFrame(gamepadFrame);
+    showControllerFocus();
   };
 }
 """.replace('__CLOSE_BUTTON__', json.dumps(close_button))

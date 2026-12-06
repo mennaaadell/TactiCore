@@ -189,8 +189,8 @@ export default function({parentElement, data}) {
     if (closeHint && closeHint.textContent !== labels[2]) closeHint.textContent = labels[2];
   }
 
+  const showControllerFocus = controllerFocus();
   let previous;
-  let focused;
   let frame;
   let gamepadAvailable = typeof navigator.getGamepads === 'function';
   const repeatAfter = {};
@@ -198,6 +198,7 @@ export default function({parentElement, data}) {
     cancelAnimationFrame(frame);
     if (document.hidden) {
       previous = null;
+      showControllerFocus();
       return;
     }
     let pad;
@@ -211,17 +212,18 @@ export default function({parentElement, data}) {
     }
     if (!pad) {
       previous = null;
-      focused?.classList.remove('tc-pad-focus');
-      focused = null;
+      showControllerFocus();
       inputMode(gamepadAvailable ? 'No Controller' : 'Controller Unavailable',
         gamepadAvailable ? 'idle' : 'unavailable');
       return;
     }
     inputMode('Controller Connected', 'connected', pad);
-    if (document.activeElement !== focused) {
-      focused?.classList.remove('tc-pad-focus');
-      focused = document.activeElement;
-      if (focused !== document.body) focused.classList.add('tc-pad-focus');
+    const dialog = overlay();
+    const active = document.activeElement;
+    if (dialog && (active === dialog || !dialog.contains(active))) {
+      focusable(dialog)[0]?.focus({preventScroll: true});
+    } else if (!dialog && (active === document.body || active === main)) {
+      summary.focus({preventScroll: true});
     }
     const pressed = index => Boolean(pad.buttons[index]?.pressed);
     const deadzone = Number(preferences?.deadzone) || .6;
@@ -254,6 +256,9 @@ export default function({parentElement, data}) {
     if (Math.abs(scroll) > .18) {
       (overlay() || (sections.open ? menu : main))?.scrollBy(0, Math.sign(scroll) * Math.abs(scroll) ** 1.3 * 22);
     }
+    const focused = document.activeElement;
+    showControllerFocus(focused !== document.body && (main?.contains(focused) || overlay()?.contains(focused))
+      ? focused : null);
     previous = {index: pad.index, directional, buttons};
     frame = requestAnimationFrame(poll);
   }
@@ -266,6 +271,6 @@ export default function({parentElement, data}) {
   return () => {
     listeners.abort();
     cancelAnimationFrame(frame);
-    focused?.classList.remove('tc-pad-focus');
+    showControllerFocus();
   };
 }

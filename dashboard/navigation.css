@@ -45,6 +45,30 @@
 }
 .tc-header-nav a[aria-current="page"]::after { background: var(--tc-accent); }
 .tc-header a:focus-visible { outline: 2px solid var(--tc-accent); outline-offset: 2px; }
+
+:root { --tc-controller-focus: #ffdb48; }
+.tc-pad-focus {
+  outline: 3px solid var(--tc-controller-focus) !important;
+  outline-offset: 2px !important;
+}
+.tc-pad-focus:is([role="option"], [data-testid="stDataFrame"]),
+.tc-analyst-sections .tc-pad-focus {
+  outline-offset: -3px !important;
+}
+.tc-card:has(> .tc-pad-focus) {
+  z-index: 6;
+}
+.tc-card:has(> .tc-pad-focus) .focus-edge {
+  display: inline;
+  stroke: var(--tc-controller-focus) !important;
+  stroke-width: 4;
+}
+.tc-card:has(> .tc-pad-focus) .focus-halo {
+  display: inline;
+  stroke: #ffdb4855;
+}
+.tc-card > .tc-pad-focus { outline: none !important; }
+
 .tc-pad {
   position: absolute; inset: 17% 4.7% 17% auto; width: 15.7%;
   display: flex; align-items: center; white-space: nowrap; color: #fff;

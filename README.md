@@ -1,6 +1,6 @@
 # TactiCore
 
-TactiCore is a football analytics project built by **Mohamed Tamer** and **Menna Allah Mohamd** for the Big Data Analytics course. We used PySpark to process **41,594,510 recorded events** from 26,547 fixtures in the OpenPlay dataset, then built a Streamlit dashboard to explore the results.
+TactiCore is a football analytics project built by **Menna Allah Mohamd**and **Mohamed Tamer** for the Big Data Analytics course. We used PySpark to process **41,594,510 recorded events** from 26,547 fixtures in the OpenPlay dataset, then built a Streamlit dashboard to explore the results.
 
 ## What we built
 

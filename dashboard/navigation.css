@@ -1,0 +1,97 @@
+.tc-header {
+  --tc-accent: var(--tc-user-accent, #bafd43);
+  position: absolute; z-index: 8; inset: 0 0 auto; height: var(--tc-header-height);
+  box-sizing: border-box; border-bottom: 1px solid #596f80;
+  background: linear-gradient(90deg, transparent 2%, #0b1420 9%, #162537 93%, transparent 98%),
+    var(--tc-art) left top / 100% 100cqh no-repeat #0b1420;
+}
+.tc-header::after {
+  content: ""; position: absolute; inset: 27% auto 27% 27.25%;
+  border-left: 1px solid #8c9caa; pointer-events: none;
+}
+.tc-brand {
+  position: absolute; inset: 50% auto auto 8.2%; width: 16.5%; aspect-ratio: 264 / 48;
+  transform: translateY(-50%); mix-blend-mode: screen;
+}
+/* Display the existing wordmark from its location in the Home artwork. */
+.tc-brand::before {
+  content: ""; display: block; height: 100%; width: 100%;
+  background: var(--tc-art) 9.805% 1.995% / 606.06% 1875% no-repeat;
+  filter: contrast(1.18);
+}
+.tc-header-nav {
+  position: absolute; inset: 0 24.9% 0 29%;
+  display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-items: center;
+}
+.tc-header-nav a {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  min-width: 0; height: 60%; isolation: isolate; color: #dce7ec;
+  font-size: var(--tc-text-navigation); font-weight: 600; line-height: 1; text-decoration: none;
+}
+.tc-header-nav a::before {
+  content: ""; position: absolute; z-index: -1; inset: 0 6%; transform: skew(-12deg);
+  border: 1px solid transparent; border-radius: .36em;
+}
+.tc-header-nav a[data-route="home"]::after {
+  content: ""; order: -1; width: .9em; height: .9em; margin-right: .35em;
+  background: currentColor; clip-path: polygon(50% 0, 100% 44%, 88% 44%, 88% 100%, 59% 100%, 59% 67%, 41% 67%, 41% 100%, 12% 100%, 12% 44%, 0 44%);
+}
+.tc-header-nav a:hover, .tc-header-nav a:focus-visible, .tc-header-nav a[aria-current="page"] { color: #f7ffeb; }
+.tc-header-nav a:hover::before, .tc-header-nav a:focus-visible::before { border-color: #94a883; }
+.tc-header-nav a[aria-current="page"]::before {
+  border-color: var(--tc-accent); background: #0a151a;
+  box-shadow: 0 0 .6em color-mix(in srgb, var(--tc-accent), transparent 57%),
+    inset 0 0 .5em color-mix(in srgb, var(--tc-accent), transparent 80%);
+}
+.tc-header-nav a[aria-current="page"]::after { background: var(--tc-accent); }
+.tc-header a:focus-visible { outline: 2px solid var(--tc-accent); outline-offset: 2px; }
+
+:root { --tc-controller-focus: #ffdb48; }
+.tc-pad-focus {
+  outline: 3px solid var(--tc-controller-focus) !important;
+  outline-offset: 2px !important;
+}
+.tc-pad-focus:is([role="option"], [data-testid="stDataFrame"]),
+.tc-analyst-sections .tc-pad-focus {
+  outline-offset: -3px !important;
+}
+.tc-card:has(> .tc-pad-focus) {
+  z-index: 6;
+}
+.tc-card:has(> .tc-pad-focus) .focus-edge {
+  display: inline;
+  stroke: var(--tc-controller-focus) !important;
+  stroke-width: 4;
+}
+.tc-card:has(> .tc-pad-focus) .focus-halo {
+  display: inline;
+  stroke: #ffdb4855;
+}
+.tc-card > .tc-pad-focus { outline: none !important; }
+
+.tc-pad {
+  position: absolute; inset: 17% 4.7% 17% auto; width: 15.7%;
+  display: flex; align-items: center; white-space: nowrap; color: #fff;
+}
+.tc-pad-frame { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.tc-pad-icon, .tc-pad-dot, .tc-pad-label { position: relative; }
+.tc-pad-icon { width: 2.2cqw; margin-inline: .95cqw .93cqw; flex: none; }
+.tc-pad-dot { width: .73cqw; aspect-ratio: 1; border-radius: 50%; background: #8493a2; margin-right: .55cqw; flex: none; }
+.tc-pad[data-state="connected"] .tc-pad-dot { background: var(--tc-accent); box-shadow: 0 0 .35cqw #b0ed40a0; }
+.tc-pad-label { font-size: var(--tc-text-body); font-weight: 700; line-height: 1; letter-spacing: -.015em; }
+@container (max-width: 1050px) {
+  .tc-pad { justify-content: center; width: 9%; }
+  .tc-pad-icon { width: clamp(.95rem, 3cqw, 1.65rem); margin-inline: 0 .4rem; }
+  .tc-pad-dot { width: .4rem; margin-right: 0; }
+  .tc-pad-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+@container (max-width: 720px) {
+  .tc-header { background: #0b1420; }
+  .tc-header::after { display: none; }
+  .tc-brand { inset-inline-start: 3%; width: 6.7%; height: 1.25rem; overflow: hidden; }
+  .tc-brand::before { width: 7rem; height: auto; aspect-ratio: 264 / 48; }
+  .tc-header-nav { inset-inline: 11% 14%; }
+  .tc-header-nav a { height: 80%; }
+  .tc-header-nav a[data-route="home"]::after { display: none; }
+  .tc-pad { right: 2%; width: 10%; }
+}

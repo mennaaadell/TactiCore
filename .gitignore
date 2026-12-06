@@ -25,3 +25,14 @@ derby.log
 # IDE
 .vscode/
 .idea/
+
+# Local Python environments and caches
+.venv_friend/
+*.py[cod]
+# Local dashboard state and editor lock files
+.tacticore/
+~$*.docx
+# Local configuration with credentials
+.env.*
+!.env.example
+.streamlit/secrets.toml
